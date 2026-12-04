@@ -1,0 +1,4 @@
+,HR,CI_low,CI_high,p
+Age (per year),1.011,0.993,1.03,0.232
+Female vs male,0.575,0.414,0.799,0.001
+ECOG (per point),1.59,1.273,1.986,0.0

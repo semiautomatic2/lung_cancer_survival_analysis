@@ -1,0 +1,9 @@
+pandas
+numpy
+scipy
+statsmodels
+pingouin
+lifelines
+matplotlib
+seaborn
+tabulate
